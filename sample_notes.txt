@@ -1,0 +1,10 @@
+Hi team,
+
+For the upcoming project, please review the design mockups here: https://www.designhub.com/mockups/project-alpha
+I also found a great article on best practices for this kind of deployment. Check it out at http://tech-blogs.com/deployment-guide.
+
+Don't forget the main company portal: www.mycompany-internal.portal
+Let me know if you have any questions.
+
+Best,
+Alex

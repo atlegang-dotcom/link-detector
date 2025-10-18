@@ -1,0 +1,11 @@
+Research Log - Biomechanics Study
+
+Primary Source: The initial dataset was provided by the University of Michigan's public repository (ftp://data.umich.edu/biomech/2023/set1.csv).
+Secondary Analysis: We cross-referenced with the findings from https://journals.bio.org/2022/08/elasticity-in-connective-tissue.
+
+Additional Resources:
+- General information on the field: www.biomechanics-world-news.com
+- Software toolkit download: http://www.biomech-toolkit.org/downloads/v2.1
+- Conference details (upcoming): https://conference.biomech.org/2024
+
+Note: The data from "biomechanics-world-news.com" should be verified with a primary source.

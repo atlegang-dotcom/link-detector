@@ -1,0 +1,10 @@
+User Feedback for "AwesomeApp"
+
+Hey, I love the app! I found it through my friend's blog: mydailytechblog.com/reviews/awesomeapp.
+
+One thing: the "Share" button seems to link to an old version of your social page? It took me to "http://www.awesomeapp.com/social/v1" which doesn't exist anymore. The new one is https://awesomeapp.com/social.
+
+Also, I saw a competitor at www.otherapp.com. Just FYI!
+
+Keep up the good work.
+- A loyal user

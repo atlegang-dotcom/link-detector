@@ -1,0 +1,8 @@
+Quick Ideas & To-Do List
+
+- Look into that new JS framework everyone's talking about. I think it's on gitlab.com/new-js-framework/docs
+- The color palette for the new site should be inspired by this: https://coolors.co/palettes/trending.
+- Remember to buy the domain name! Check availability at namecheap.com or GoDaddy.
+- The marketing team needs assets. They're in the shared drive at \\NETWORKDRIVE\Marketing\Assets (is this a link? no) but the external partner portal is at https://partner-portal.ourcompany.com/assets/v2.
+- Someone sent me a link to "a great tool" but it was just "http://broken-link.example.com". Need to follow up on that.
+- Also, check out example.com? It's a classic.
