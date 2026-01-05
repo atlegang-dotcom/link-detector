@@ -1,37 +1,21 @@
 import sys
 from helper import *
-import re
 
-# Extract required varibles
 
-# file string
-file = sys.argv[-1]
+# Filter request
+print("Hello there, link detector here, happy to assist")
+print("do you want to check a local file resource or an external url resource?")
 
-# link pattern
-expression = re.compile(r"(?:https?|ftp)?(?::\/\/)?(?:[\w-]+\.)+(?:[\w]+)(?:(?:\/[\w-]+)+)?")
+resource = input("choose 1 between file or url > ")
 
-# detect link
-def detectLink(doc):
-    # open file
-    with open(doc, "r") as text:
-        contents = text.read()
+if resource.lower() == "file":
+    file = input("Insert file path > ")
+    print (detectLinkInFile(file))
 
-    # find links
-    rawLinks = expression.findall(contents)
-    links = ["".join(x) for x in rawLinks]
+elif resource.lower() == "url":
+    url = input("Insert url > ")
+    print (detectLinkInUrl(url))
 
-    # check link status code
-    result = {
-        "result": "There are {} links found in this document".format(len(links)),
-        "data": []
-    }
-    for link in links:
-        if "https://" in link or "http://" in link or "ftp://" in link:
-            checkLink(link, result)
-        else:
-            newLink = "https://"+link
-            checkLink(newLink, result)
-    
-    return result
-
-print(detectLink(file))
+else:
+    print("Ooops! you must've added space or gave the wrong option, we don't mind capital letters only")
+    resource = input("choose between file or url > ")
